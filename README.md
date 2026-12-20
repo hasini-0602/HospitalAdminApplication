@@ -9,12 +9,12 @@
 
 | Field | Details |
 | :--- | :--- |
-| **Group / Team / Batch Name** | `[Enter Group/Team/Batch name]` |
-| **Student Name** | `[Enter full name]` |
-| **Student ID / Register Number** | `[Enter ID]` |
+| **Group / Team / Batch Name** | `Section3F – Group5` |
+| **Student Name** | `Polur Hasini, Preetam Kirankumar Shettar, Rudramma S T` |
+| **Student ID / Register Number** | `1BM25AI116, 1BM25AI124, 1BM25AI140 ` |
 | **Project Title** | 6. Hospital Appointment and Patient Administration System |
-| **Course / Lab / Batch** | `[Enter details]` |
-| **Submission Date** | `[DD-MM-YYYY]` |
+| **Course / Lab / Batch** | `Skill Lab – Java Full Stack Development` |
+| **Submission Date** | `20-12-2026` |
 
 ---
 
