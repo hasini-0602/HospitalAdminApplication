@@ -1,8 +1,9 @@
 import { HttpErrorResponse, HttpParams } from '@angular/common/http';
 import { throwError } from 'rxjs';
+import { environment } from '../../../environments/environment';
 import { ApiErrorResponse } from '../models/clinic.models';
 
-export const API_BASE_URL = 'http://localhost:8080/api';
+export const API_BASE_URL = environment.apiBaseUrl;
 
 export function buildHttpParams(filters: Record<string, string | number | boolean | undefined | null>): HttpParams {
   let params = new HttpParams();
